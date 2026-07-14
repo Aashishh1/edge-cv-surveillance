@@ -1,0 +1,11 @@
+torch
+torchvision
+ultralytics
+opencv-python
+onnx
+onnxruntime
+numpy
+pandas
+pytest
+pytest-cov
+# TensorRT is installed separately from NVIDIA and remains optional for this project.

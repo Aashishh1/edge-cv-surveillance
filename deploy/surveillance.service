@@ -1,0 +1,14 @@
+[Unit]
+Description=Edge CV Surveillance Pipeline
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/edge-cv-surveillance
+ExecStart=/opt/edge-cv-surveillance/.venv/bin/python -m src.pipeline --source 0 --save-output
+Restart=on-failure
+RestartSec=5
+User=surveillance
+
+[Install]
+WantedBy=multi-user.target

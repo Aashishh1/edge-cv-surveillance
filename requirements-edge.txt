@@ -1,0 +1,4 @@
+numpy
+opencv-python-headless
+onnxruntime
+# Install the platform-specific ONNX Runtime execution provider separately.

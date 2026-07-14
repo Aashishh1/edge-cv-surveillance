@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.test-tmp/
+pytest-cache-files-*/
+.coverage
+models/*.pt
+models/*.onnx
+models/*.trt
+reports/*.mp4
+reports/*.csv
+reports/alerts/
+tests/artifacts/
